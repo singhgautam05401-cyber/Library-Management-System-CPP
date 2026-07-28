@@ -1,0 +1,4 @@
+101|Mastering c++|Bjarne Stroustrup|0|-|-
+102|DSA Made Easy|Love Babbar|1|Gautam Singh|28-02-2026
+103|Computer Network|Gate Smashers|0|-|-
+104|DBMS|Harsh Singh|0|-|-

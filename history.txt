@@ -1,0 +1,3 @@
+27-07-2026|RETURN|101|Mastering c++|Gautam Singh|Rs.695
+01-06-2026|ISSUE|101|Mastering c++|Aman Singh|Rs.0
+28-07-2026|RETURN|101|Mastering c++|Aman Singh|Rs.250
