@@ -139,7 +139,29 @@ g++ main.cpp -o main
 
 # 📸 Screenshots
 
-> Screenshots will be added soon.
+# 📸 Screenshots
+
+## 🔐 Login Screen
+
+![Login Screen](screenshots/login.png)
+
+---
+
+## 📊 Dashboard
+
+![Dashboard](screenshots/dashboard.png)
+
+---
+
+## 📚 View Books
+
+![View Books](screenshots/viewbooks.png)
+
+---
+
+## 📜 Transaction History
+
+![Transaction History](screenshots/transactionhistory.png)
 
 ---
 
